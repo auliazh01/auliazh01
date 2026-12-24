@@ -13,7 +13,7 @@ IT specialist and computer teacher based in Bogor, Indonesia, with 15 years of t
 ### Featured projects
 
 - **[Noviot](https://noviot.my.id)** — a web-based Arduino & ESP32 simulator that lets students learn electronics and coding right in the browser, no hardware required.
-- **[Robot Pintar A2I2](https://github.com/auliazh01-crypto/robot-pintar-a2i2)** — a smart robot project combining embedded systems, IoT, and AI-assisted learning.
+- **[Robot Pintar A2I2](https://github.com/auliazh01/robot-pintar-a2i2)** — a smart robot project combining embedded systems, IoT, and AI-assisted learning.
 
 ### Contact
 
